@@ -1,0 +1,119 @@
+{
+  "entrenamientos": [
+    {
+      "id": 1,
+      "name": "Entrenamiento de Piernas",
+      "image": "https://www.deportesaludable.com/wp-content/uploads/2021/01/entrenamiento-piernas-e1610219839561.jpg",
+      "description": "Rutina completa para fortalecer piernas y glúteos.",
+      "exercises": [
+        {
+          "name": "Sentadillas",
+          "steps": "3 series de 12 repeticiones",
+          "image": "https://tse3.mm.bing.net/th/id/OIP.CfHSYFywO5ykysx4Bqnb4gHaE7"
+        },
+        {
+          "name": "Zancadas",
+          "steps": "3 series de 10 por pierna",
+          "image": "https://tse1.mm.bing.net/th/id/OIP.IkZ0v1rVPqKf1PxVf306vwHaE8"
+        },
+        {
+          "name": "Elevación de talones",
+          "steps": "3 series de 15 repeticiones",
+          "image": "https://www.sportadictos.com/wp-content/uploads/2020/06/elevacion-de-talon.jpg"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Entrenamiento de Espalda",
+      "image": "https://tse3.mm.bing.net/th/id/OIP.qcnwYnGSqY76QtCu-ShCuwHaEK?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "description": "Ejercicios para mejorar la postura y la fuerza.",
+      "exercises": [
+        {
+          "name": "Dominadas",
+          "steps": "3 series al fallo",
+          "image": "https://www.lifefitness.com/media/fitness/image/lat-pull-down.jpg"
+        },
+        {
+          "name": "Remo con mancuerna",
+          "steps": "3 series de 12 repeticiones por lado",
+          "image": "https://www.bodybuilding.com/images/2016/row.jpg"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Cardio HIIT",
+      "image": "https://mejorconsalud.as.com/wp-content/uploads/2021/02/entrenamiento-hiit.jpg",
+      "description": "Entrenamiento intensivo para quemar calorías rápidamente.",
+      "exercises": [
+        {
+          "name": "Burpees",
+          "steps": "3 series de 15 repeticiones",
+          "image": "https://www.menshealth.com.es/media/menshealth/images/2020/11/burpee.jpg"
+        },
+        {
+          "name": "Jumping Jacks",
+          "steps": "3 series de 50 repeticiones",
+          "image": "https://www.livestrong.com/thmb/xRj5hW1u-vA69YJvXv6P6CZZ3i4=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/jumpingjacks-56a7a3fd3df78cf772a4a3a0.jpg"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Estiramientos",
+      "image": "https://www.entrenamiento.com/wp-content/uploads/2017/08/estiramiento.jpg",
+      "description": "Ejercicios para evitar lesiones y mejorar la flexibilidad.",
+      "exercises": [
+        {
+          "name": "Estiramiento de piernas",
+          "steps": "Mantener 30 segundos cada pierna",
+          "image": "https://www.healthline.com/hlcmsresource/images/Stretching-Hamstring-732x549-Thumb.jpg"
+        },
+        {
+          "name": "Estiramiento de espalda",
+          "steps": "Mantener 30 segundos",
+          "image": "https://www.verywellfit.com/thmb/abc123/stretching-back.jpg"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Entrenamiento de Brazos",
+      "image": "https://i.blogs.es/bca5a6/1366_2000/1366_2000.jpeg",
+      "description": "Fortalece bíceps y tríceps.",
+      "exercises": [
+        {
+          "name": "Curl de bíceps",
+          "steps": "3 series de 12 repeticiones",
+          "image": "https://www.bodybuilding.com/images/curl-biceps.jpg"
+        },
+        {
+          "name": "Fondos de tríceps",
+          "steps": "3 series de 15 repeticiones",
+          "image": "https://www.verywellfit.com/thmb/tricep-dips.jpg"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Abdominales",
+      "image": "https://tse1.explicit.bing.net/th/id/OIP.7l3sprz33PGwZsJ3C0VvlAAAAA?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "description": "Entrenamiento que fortalece el core y mejora la postura.",
+      "exercises": [
+        {
+          "name": "Crunches",
+          "steps": "3 series de 20 repeticiones",
+          "image": "https://www.menshealth.com/es/media/menshealth/images/2018/12/crunch.jpg"
+        },
+        {
+          "name": "Plancha",
+          "steps": "3 series de 1 minuto",
+          "image": "https://www.verywellfit.com/thmb/plank-exercise.jpg"
+        }
+      ]
+    }
+  ]
+}
+
+    
